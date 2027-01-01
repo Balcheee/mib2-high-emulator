@@ -1,0 +1,8 @@
+-XX:-DontCompileHugeMethods
+--add-exports
+java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED
+--add-exports
+java.base/jdk.internal.org.objectweb.asm.commons=ALL-UNNAMED
+-Djava.security.manager=allow
+-cp
+bin

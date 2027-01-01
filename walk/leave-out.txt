@@ -1,0 +1,17 @@
+# What the walk does not do, and why.
+# screen number | entry | reason        the entry is not pressed; * = every entry of this screen
+# screen number | =     | reason        the walk does not go on from this screen, because another area begins there
+# ! | text of a fault | reason         a fault that the emulator itself causes; the reason is written behind the line instead of FAULT
+! | HGJ: invalid handle, in fi.hybrid.commons.NativeHandleHash.find | 3D: page turn not drawn
+1      | = | area MENU
+1      | Themes | our page of themes has the same number as the start page and changes the colors; tests/test_ui.py goes through it
+10024  | = | area RADIO
+20211  | = | area MEDIA
+30021  | = | area TEL
+40149  | = | area NAV
+60138  | = | area CAR
+100038 | = | area TONE
+110024 | = | area MENU+SK_NE
+110014 | * | changes the language of the whole MMI
+110022 | Yes | restores the factory settings
+10044  | Yes | deletes all presets, and with them this menu

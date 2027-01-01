@@ -1,0 +1,35 @@
+# Everything is ignored unless it is named here. So nothing that the emulator makes from a firmware
+# (firmware, units, out, bin, logs, firmware.txt) can be uploaded by mistake.
+/*
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/README.md
+!/Emulator.bat
+!/car/
+!/convert.py
+!/docs/
+!/emu.args
+!/j9img.py
+!/src/
+!/test.sh
+!/tests/
+!/walk/
+
+# never, wherever it is
+*.canim
+*.class
+*.img
+*.jar
+*.jpg
+*.jxe
+*.kzb
+*.png
+*.so
+*.ttf
+*.zip
+__pycache__/
+
+# the two screenshots for the guide
+!/docs/emulator.png
+!/docs/redesign.png
